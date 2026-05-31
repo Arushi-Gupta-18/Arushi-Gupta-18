@@ -1,5 +1,7 @@
 # Hi, I'm Arushi 🌸
 
+UI/UX Designer based in Bangalore — driven by the belief that good design starts with understanding people, not just aesthetics
+
 I care just as much about *why* something is built as *how* it looks. I think in user flows, sketch in Figma, and won't stop until the experience actually feels right.
 
 ---
@@ -7,17 +9,29 @@ I care just as much about *why* something is built as *how* it looks. I think in
 ## 🎨 What I do
 
 **UI/UX Design**
-Figma · Design Systems · Wireframing · User Research · Prototyping
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Prototyping](https://img.shields.io/badge/Prototyping-A259FF?style=for-the-badge&logo=framer&logoColor=white)
+![Design Systems](https://img.shields.io/badge/Design%20Systems-0ACF83?style=for-the-badge&logo=storybook&logoColor=white)
+![User Research](https://img.shields.io/badge/User%20Research-FF7262?style=for-the-badge&logo=googlemeet&logoColor=white)
+![Wireframing](https://img.shields.io/badge/Wireframing-1ABCFE?style=for-the-badge&logo=figma&logoColor=white)
 
 **Web Development**
-HTML · CSS · JavaScript · Responsive Design
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Currently exploring**
-Data Science · Data Mining · Business Operations & Management
+
+![Data Science](https://img.shields.io/badge/Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Data Mining](https://img.shields.io/badge/Data%20Mining-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Business Ops](https://img.shields.io/badge/Business%20Ops-0052CC?style=for-the-badge&logo=confluence&logoColor=white)
 
 ---
 
-## 🙋 A bit about me
+## ⭐ A bit about me
 
 - I'm a *people-first* designer — I genuinely enjoy understanding how someone thinks before I start solving for them
 - My design process usually starts with a conversation, not a canvas
