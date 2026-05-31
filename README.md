@@ -23,11 +23,16 @@ I care just as much about *why* something is built as *how* it looks. I think in
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Responsive Design](https://img.shields.io/badge/Responsive%20Design-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**Currently exploring**
+**Data & Analytics**
 
-![Data Science](https://img.shields.io/badge/Data%20Science-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Data Mining](https://img.shields.io/badge/Data%20Mining-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Business Ops](https://img.shields.io/badge/Business%20Ops-0052CC?style=for-the-badge&logo=confluence&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Aspiring toward**
+
+![Business Operations](https://img.shields.io/badge/Business%20Operations-0052CC?style=for-the-badge&logo=confluence&logoColor=white)
+![Management](https://img.shields.io/badge/Management-172B4D?style=for-the-badge&logo=notion&logoColor=white)
 
 ---
 
