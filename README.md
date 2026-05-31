@@ -1,7 +1,5 @@
 # Hi, I'm Arushi 🌸
 
-> BCA student at Chanakya University, Bangalore — designing things that make sense to people.
-
 I care just as much about *why* something is built as *how* it looks. I think in user flows, sketch in Figma, and won't stop until the experience actually feels right.
 
 ---
