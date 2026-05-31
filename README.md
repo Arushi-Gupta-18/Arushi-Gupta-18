@@ -1,6 +1,6 @@
 # Hi, I'm Arushi 🌸
 
-UI/UX Designer based in Bangalore — driven by the belief that good design starts with understanding people, not just aesthetics
+UI/UX Designer based in Bangalore -- Driven by the belief that good design starts with understanding people, not just aesthetics
 
 I care just as much about *why* something is built as *how* it looks. I think in user flows, sketch in Figma, and won't stop until the experience actually feels right.
 
@@ -38,10 +38,10 @@ I care just as much about *why* something is built as *how* it looks. I think in
 
 ## ⭐ A bit about me
 
-- I'm a *people-first* designer — I genuinely enjoy understanding how someone thinks before I start solving for them
+- I'm a *people-first* designer, I genuinely enjoy understanding how someone thinks before I start solving for them
 - My design process usually starts with a conversation, not a canvas
 - I work well in teams and I'm easy to reach out to (seriously, my DMs are open)
-- Lowkey obsessed with details that most people don't notice — and very happy when someone does
+- Lowkey obsessed with details that most people don't notice, and very happy when someone does
 - Curious about how businesses actually run — not just the product, but the ops behind it
 
 ---
